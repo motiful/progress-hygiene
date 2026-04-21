@@ -1,0 +1,10 @@
+description: "Progress tree discipline — one root per project, zero drift between AI sessions. Location matrix, NN- naming, frontmatter, tree protocol, handoff generation. Pairs with progress-hygiene-rules."
+topics:
+  - agent-skills
+  - progress-tracking
+  - session-handoff
+  - documentation
+  - project-management
+  - claude-code
+  - codex
+  - cursor
