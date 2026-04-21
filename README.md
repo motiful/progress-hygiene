@@ -130,7 +130,7 @@ references/
   frontmatter-spec.md                 — title/created/updated/status schema + render/validate defs
   tree-structure.md                   — Subtree triggers, pointer-style parent-child, depth ceiling
   handoff-protocol.md                 — Incoming read order, outgoing prompt template, confirmation gate
-  migration-playbook.md               — Generic audit_project / migrate_file / report_findings + worked example
+  migration-playbook.md               — Generic audit_project / classify_finding / migrate_file / report_findings procedure
 ```
 
 ## Replaces progress-archive

@@ -210,4 +210,4 @@ Full template and verification checklist in `references/handoff-protocol.md`.
 - [`references/frontmatter-spec.md`](references/frontmatter-spec.md) — Required and optional fields, status enum, date format, enforcement
 - [`references/tree-structure.md`](references/tree-structure.md) — When to open a child, parent-child pointer format, max nesting depth, status propagation
 - [`references/handoff-protocol.md`](references/handoff-protocol.md) — Incoming read order, outgoing prompt template, verification before handoff
-- [`references/migration-playbook.md`](references/migration-playbook.md) — Per-file migration plan for existing motifpool progress files (worked example)
+- [`references/migration-playbook.md`](references/migration-playbook.md) — Generic audit/classify/migrate/report procedure for retrofitting existing projects to the methodology (no project-specific inventory — that lives in each project's backstage)
